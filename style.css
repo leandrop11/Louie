@@ -1,0 +1,238 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{display: flex;}
+
+.esquerda{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(248, 243, 243);
+    width: 22%;
+    height: 100vh;
+    text-align: center;
+}
+
+.cima{
+    margin-left: 5%;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+a img {
+    border-radius: 55%;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin-top: 10%;
+}
+
+.pags{
+    list-style: none;
+    text-align: center;
+    padding: 50px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.caixa{
+    padding-top: 250px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: rgb(51, 51, 51);
+}
+
+#email{
+    width: 224px;
+    height: 52px;
+    letter-spacing: 1px;
+} 
+
+.direita1 {
+    background-color: rgb(247, 247, 247);
+    width: 100%;
+    height: 963px;
+    padding-left: 20%;
+}
+
+
+.imgcentro img {
+    height: 963px;
+    object-fit: cover;
+    width: 730px;
+}
+
+.louie{
+    color: rgb(228, 226, 226);
+    position: absolute;
+    left: 60%;
+    top:20%;
+    font-size: 37px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.hello{
+    
+    position: absolute;
+    left: 7%;
+    top: 10%;
+    color: #b9b9b9;
+    font-size: 25px;
+}
+
+.louie2{
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    display: inline-block;
+ display: flex;
+ -ms-flex-align: center;
+ position: absolute;
+ top: 28%;
+ font-size: 40px;
+ line-height: 50px;
+}
+
+.photo{
+    color: rgb(196, 174, 119);
+    display: inline-block;
+
+}
+
+.iam{
+    color: rgb(139, 136, 136);
+    font-size:18px ;
+ display: flex;
+ -ms-flex-align: end;
+}
+
+.ass{
+    font-family: "Herr Von Muellerhoff";
+    color: #000000cc;
+}
+
+.logo{
+    display: flex;
+    width: 35px;
+    height: 35px;
+    
+}
+
+
+.logo img{ 
+    margin-left: 45px;
+}
+
+.follow{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    color: #000000cc;
+    font-size: 0.9em;
+    letter-spacing: 2px;
+    padding-top: 50px;
+    padding-bottom: 35px;
+}
+
+.mulher{
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+    display: flex;
+}
+
+.mulher img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mulher div{
+    width: 200px;
+    height: 200px;
+}
+
+footer{
+    background-color: #242423;
+    height: 560px;
+    width: 100%;
+    margin-top: 100px;
+    position: relative;
+}
+
+.Home{
+    text-decoration: underline;
+}
+
+footer div{
+    color: white;
+    display: inline-block;
+    position: relative;
+    left: 15%;
+    top: 10%;
+    padding-right: 150px;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
+
+footer img{
+    width: 100px;
+    height: 100px;
+}
+
+footer .fotos ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    flex-wrap: wrap;
+    width: 300px;
+    padding: 0;
+    padding-top: 30px;
+    margin: 0;
+}
+
+.fotos{
+    vertical-align: top;
+    margin: 0;
+}
+
+.archives{
+    vertical-align: top;
+}
+
+.archives ul{
+    padding: 0;
+}
+
+.archives ul li  {
+    margin-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    list-style: none;
+}
+
+.archives ul li a {
+    text-decoration: none;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.Copyright{
+        margin-top: 40px;
+        font-size: 14px;
+        color: #999999;
+        font-family: "Montserrat", sans-serif;
+}
+
+.question ul {
+    list-style: none;
+    color: #ffffff;
+    font-size: 0.9em;
+}
+
+#loc{
+    color: #b3b3b3;
+}
